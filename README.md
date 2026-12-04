@@ -1,28 +1,21 @@
-Food Delivery System
 
-A backend REST API project developed using Java and Spring Boot to manage food delivery orders. The application provides endpoints to create, update, retrieve, and delete orders, with order data stored in PostgreSQL using Spring Data JPA.
+# Food Delivery System
 
+A backend REST API project developed using **Java** and **Spring Boot** to manage food delivery orders. The application provides endpoints to create, update, retrieve, and delete orders, with order data stored in **PostgreSQL** using Spring Data JPA.
 
-Technologies Used
+## Technologies Used
 
+- Java 21
+- Spring Boot 4.1.1
+- Spring Web MVC
+- Spring Data JPA
+- Hibernate
+- PostgreSQL
+- Maven
 
-Java 21
+## Project Structure
 
-Spring Boot 4.1.1
-
-Spring Web MVC
-
-Spring Data JPA
-
-Hibernate
-
-PostgreSQL
-
-Maven
-
-
-Project Structure
-
+```text
 Food-Delivery-System/
 ├── .mvn/
 ├── src/
@@ -48,100 +41,91 @@ Food-Delivery-System/
 ├── mvnw
 ├── mvnw.cmd
 └── pom.xml
+```
 
-Current Features
+## Current Features
 
+- Create a food delivery order.
+- Update an existing order.
+- Retrieve an order using its ID.
+- Delete an order using its ID.
+- Store orders and order items using Spring Data JPA and PostgreSQL.
+- Calculate an order total from item quantities and unit prices.
+- Set a new order's initial status to `Pending`.
 
-Create a food delivery order.
+## REST API Endpoints
 
-Update an existing order.
+**Base URL:**
 
-Retrieve an order using its ID.
-
-Delete an order using its ID.
-
-Store orders and order items using Spring Data JPA and PostgreSQL.
-
-Calculate an order total from item quantities and unit prices.
-
-Set a new order's initial status to Pending.
-
-
-REST API Endpoints
-
-Base URL:
-
-
+```text
 http://localhost:8080/api/orders
+```
 
-Method	Endpoint	Description
-POST	/api/orders	Create an order
-PUT	/api/orders	Update an order
-GET	/api/orders/{id}	Retrieve an order by ID
-DELETE	/api/orders/{id}	Delete an order by ID
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/orders` | Create an order |
+| PUT | `/api/orders` | Update an order |
+| GET | `/api/orders/{id}` | Retrieve an order by ID |
+| DELETE | `/api/orders/{id}` | Delete an order by ID |
 
-Setup and Run
+## Setup and Run
 
-Prerequisites
+### Prerequisites
 
+- JDK 21
+- PostgreSQL
 
-JDK 21
+### 1. Clone the Repository
 
-PostgreSQL
-
-
-1. Clone the repository
-
+```bash
 git clone https://github.com/AsraFathima38/Food-Delivery-System.git
 cd Food-Delivery-System
+```
 
-2. Create the database
+### 2. Create the Database
 
-In PostgreSQL, create a database named:
+Create a PostgreSQL database named:
 
-
+```sql
 CREATE DATABASE food_delivery_db;
+```
 
-3. Configure your database password
+### 3. Configure Database Password
 
-Set the DB_PASSWORD environment variable to your own PostgreSQL password.
+Set your PostgreSQL password using the `DB_PASSWORD` environment variable.
 
+For Windows PowerShell:
 
-Windows PowerShell:
-
-
+```powershell
 $env:DB_PASSWORD="your_postgresql_password"
+```
 
-Replace the example value with your actual local password. Do not upload passwords or other secrets to GitHub.
+Replace the example with your actual local password. Never upload passwords to GitHub.
 
+### 4. Run the Application
 
-4. Run the application
+For Windows:
 
-Windows:
-
-
+```powershell
 .\mvnw.cmd spring-boot:run
+```
 
-The application runs on port 8080.
+The application runs on port `8080`.
 
+## Testing the API
 
-Testing the API
+You can test the REST API endpoints using Postman.
 
-You can test the REST endpoints using Postman.
+Example endpoint:
 
-
-For example, send a POST request to:
-
-
+```text
 http://localhost:8080/api/orders
+```
 
 Use a JSON request body matching the fields accepted by the order API.
 
+## Author
 
-Author
+**Asra Fathima**
 
-Asra Fathima
-
-
-GitHub Profile
-
+GitHub: [AsraFathima38](https://github.com/AsraFathima38)
